@@ -1,16 +1,85 @@
-## Hi there 👋
+# 👋 Hola, soy Maira Alejandra Rangel Murillo
 
-<!--
-**Ing-MairaAlejandraRangel/Ing-MairaAlejandraRangel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Ingeniera de Sistemas | Full Stack Developer Jr | QA Tester Jr | Analista de Datos Jr
 
-Here are some ideas to get you started:
+Soy Ingeniera de Sistemas graduada, con experiencia en desarrollo de software, investigación aplicada, transformación digital y gestión de proyectos tecnológicos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Actualmente me encuentro fortaleciendo mis conocimientos en desarrollo Full Stack, APIs REST, bases de datos, QA Testing y tecnologías modernas para la construcción de soluciones digitales.
+
+---
+
+## 🚀 Tecnologías y Herramientas
+
+### Lenguajes
+
+* Java
+* Python
+* JavaScript
+* SQL
+* HTML
+* CSS
+
+### Frameworks y Tecnologías
+
+* React
+* Node.js
+* Spring Boot
+* APIs REST
+
+### Bases de Datos
+
+* MySQL
+* SQLite
+* PostgreSQL
+
+### Herramientas
+
+* Git
+* GitHub
+* Android Studio
+* Visual Studio Code
+* Figma
+* WordPress
+
+---
+
+## 💼 Experiencia Destacada
+
+### Sociedad de Doctores e Investigadores de Colombia (SOPHIC)
+
+* Implementación y administración de perfiles profesionales en WordPress.
+* Optimización de procesos de actualización de información.
+* Elaboración de documentación técnica y manuales de usuario.
+
+### Coordinadora del Semillero de Investigación InCiC
+
+* Liderazgo de proyectos tecnológicos y de investigación.
+* Organización de eventos académicos y científicos.
+* Participación en proyectos de innovación y transformación digital.
+
+---
+
+## 📚 Formación
+
+* Ingeniera de Sistemas – Fundación Universitaria Juan de Castellanos
+* Especialización en Desarrollo de Software (En curso)
+
+---
+
+## 📌 Próximos Proyectos en este Perfil
+
+* Smart Helper (Android)
+* CRUD API con Spring Boot
+* CRUD API con NestJS
+* FRESIMARKET
+* Sistema de Gestión SOPHIC
+* Proyecto de Sensores de Calidad del Aire
+
+---
+
+## 📫 Contacto
+
+* LinkedIn: [www.linkedin.com/in/maira-alejandra-rangel-murillo](http://www.linkedin.com/in/maira-alejandra-rangel-murillo)
+* Correo: [alerangelm34@gmail.com](mailto:alerangelm34@gmail.com)
+
+Gracias por visitar mi perfil.
