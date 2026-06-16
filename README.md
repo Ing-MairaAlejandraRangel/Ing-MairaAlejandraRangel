@@ -87,7 +87,7 @@ En este perfil encontrarás proyectos desarrollados como parte de mi formación 
 
 - 💼 LinkedIn: www.linkedin.com/in/maira-alejandra-rangel-murillo
 - 📧 Correo: alerangelm34@gmail.com
-- 💻 GitHub: github.com/Ing-MairaAlejandraRangel
+- 💻 GitHub: https://github.com/Ing-MairaAlejandraRangel
 
 ---
 
