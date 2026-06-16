@@ -1,85 +1,94 @@
-# 👋 Hola, soy Maira Alejandra Rangel Murillo
+#  Soy Maira Alejandra Rangel Murillo
 
-## Ingeniera de Sistemas | Full Stack Developer Jr | QA Tester Jr | Analista de Datos Jr
+## 💻 Ingeniera de Sistemas | Desarrolladora Full Stack | Backend Java | Android | QA
 
-Soy Ingeniera de Sistemas graduada, con experiencia en desarrollo de software, investigación aplicada, transformación digital y gestión de proyectos tecnológicos.
+Soy Ingeniera de Sistemas apasionada por el desarrollo de software y la creación de soluciones tecnológicas que aporten valor a los usuarios y a las organizaciones.
 
-Actualmente me encuentro fortaleciendo mis conocimientos en desarrollo Full Stack, APIs REST, bases de datos, QA Testing y tecnologías modernas para la construcción de soluciones digitales.
+Durante mi formación he trabajado en proyectos de desarrollo web, aplicaciones Android, APIs REST y sistemas de gestión utilizando tecnologías como Java, Spring Boot, Node.js, React y PostgreSQL. Además, he participado en iniciativas de investigación, transformación digital y documentación técnica.
+
+Actualmente continúo fortaleciendo mis conocimientos en desarrollo Full Stack, calidad de software (QA), bases de datos y buenas prácticas de ingeniería.
 
 ---
 
-## 🚀 Tecnologías y Herramientas
+# 🚀 Tecnologías y herramientas
 
-### Lenguajes
+### Lenguajes de programación
 
-* Java
-* Python
-* JavaScript
-* SQL
-* HTML
-* CSS
+- Java
+- JavaScript
+- Python
+- SQL
+- HTML5
+- CSS3
 
-### Frameworks y Tecnologías
+### Frameworks y tecnologías
 
-* React
-* Node.js
-* Spring Boot
-* APIs REST
+- Spring Boot
+- React
+- Node.js
+- Express.js
+- Android SDK
+- APIs REST
 
-### Bases de Datos
+### Bases de datos
 
-* MySQL
-* SQLite
-* PostgreSQL
+- PostgreSQL
+- MySQL
+- SQLite
 
 ### Herramientas
 
-* Git
-* GitHub
-* Android Studio
-* Visual Studio Code
-* Figma
-* WordPress
+- Git
+- GitHub
+- Docker
+- Android Studio
+- Visual Studio Code
+- Figma
+- WordPress
 
 ---
 
-## 💼 Experiencia Destacada
+# 📂 Proyectos destacados
+
+En este perfil encontrarás proyectos desarrollados como parte de mi formación y experiencia práctica, entre ellos:
+
+- 📱 **Smart Helper** – Aplicación Android para la gestión de recordatorios inteligentes, geolocalización y notificaciones.
+- 🎓 **Universidad Dev Senior** – Sistema Full Stack para la administración de docentes con React, Node.js, Express y MySQL.
+- 🥭 **Frutimonchis Backend** – API REST desarrollada con Spring Boot para la gestión de inventario, compras, ventas y clientes.
+- 🏥 **Taller Despliegue Web** – Backend para la gestión de pacientes, médicos y citas utilizando Spring Boot, PostgreSQL y Docker.
+- 🎯 **Simulación Digital – Pirinola / Ruleta** – Aplicación web interactiva con estadísticas en tiempo real y persistencia en PostgreSQL.
+
+---
+
+# 💼 Experiencia destacada
 
 ### Sociedad de Doctores e Investigadores de Colombia (SOPHIC)
 
-* Implementación y administración de perfiles profesionales en WordPress.
-* Optimización de procesos de actualización de información.
-* Elaboración de documentación técnica y manuales de usuario.
+- Administración y actualización de perfiles profesionales en WordPress.
+- Elaboración de documentación técnica y manuales de usuario.
+- Optimización de procesos relacionados con la gestión de información.
 
-### Coordinadora del Semillero de Investigación InCiC
+### Semillero de Investigación InCiC
 
-* Liderazgo de proyectos tecnológicos y de investigación.
-* Organización de eventos académicos y científicos.
-* Participación en proyectos de innovación y transformación digital.
-
----
-
-## 📚 Formación
-
-* Ingeniera de Sistemas – Fundación Universitaria Juan de Castellanos
-* Especialización en Desarrollo de Software (En curso)
+- Coordinación de actividades académicas y tecnológicas.
+- Participación en proyectos de investigación e innovación.
+- Apoyo en iniciativas de transformación digital y divulgación científica.
 
 ---
 
-## 📌 Próximos Proyectos en este Perfil
+# 🎓 Formación académica
 
-* Smart Helper (Android)
-* CRUD API con Spring Boot
-* CRUD API con NestJS
-* FRESIMARKET
-* Sistema de Gestión SOPHIC
-* Proyecto de Sensores de Calidad del Aire
+- **Ingeniera de Sistemas** – Fundación Universitaria Juan de Castellanos.
+- **Especialización en Desarrollo de Software** *(en curso)*.
 
 ---
 
-## 📫 Contacto
+# 📫 Contacto
 
-* LinkedIn: [www.linkedin.com/in/maira-alejandra-rangel-murillo](http://www.linkedin.com/in/maira-alejandra-rangel-murillo)
-* Correo: [alerangelm34@gmail.com](mailto:alerangelm34@gmail.com)
+- 💼 LinkedIn: www.linkedin.com/in/maira-alejandra-rangel-murillo
+- 📧 Correo: alerangelm34@gmail.com
+- 💻 GitHub: github.com/Ing-MairaAlejandraRangel
 
-Gracias por visitar mi perfil.
+---
+
+¡Gracias por visitar mi perfil! Te invito a explorar mis proyectos y conocer las soluciones que he desarrollado.
